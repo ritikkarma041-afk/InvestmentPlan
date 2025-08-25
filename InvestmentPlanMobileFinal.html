@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowWithUs - Invest with Confidence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 40vh; /* More fluid height for responsiveness */
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        /* Updated gradient to a lighter green/teal */
+        .gradient-text {
+            background: linear-gradient(90deg, #38A3A5, #80D9A1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .flow-item {
+            border: 2px solid #80D9A1;
+            transition: all 0.3s ease;
+        }
+        .flow-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(128, 217, 161, 0.2);
+        }
+        .arrow {
+            color: #80D9A1;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <!-- Header with updated color scheme -->
+        <div class="text-center my-8">
+            <h1 class="text-3xl font-black text-gray-900 leading-tight md:text-5xl">Welcome to <span class="gradient-text">GrowWithUs</span>.</h1>
+            <h2 class="text-3xl md:text-5xl font-black text-gray-900 leading-tight">Invest with <span class="gradient-text">Confidence</span>. Grow with <span class="gradient-text">Purpose</span>.</h2>
+            <p class="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">Welcome to hassle-free investing with **GrowWithUs**. We take on the market's risks so you don't have to, ensuring your capital grows with a fixed, predictable profit.</p>
+        </header>
+
+        <section id="promise" class="text-center my-16">
+             <div class="bg-gray-100 rounded-lg shadow-xl p-8 max-w-md mx-auto">
+                <p class="text-2xl font-semibold text-gray-500">Our Guaranteed Annual Return</p>
+                <p class="text-8xl md:text-9xl font-black gradient-text my-4">25%</p>
+                <p class="text-lg text-gray-600">Your capital, our commitment. A fixed return, secured by a written agreement, year after year.</p>
+            </div>
+        </section>
+
+        <section id="strategy" class="my-20">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">Our Diversified & Resilient Strategy</h3>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">We guarantee returns by never relying on a single market. Our four-pronged strategy, perfected over four years, ensures profitability by balancing risk across uncorrelated global markets.</p>
+            </div>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-8 text-center">
+                <div class="flow-item bg-white p-6 rounded-lg shadow-md w-full md:w-60">
+                    <p class="text-4xl mb-2">📈</p>
+                    <h4 class="text-xl font-bold text-gray-900">Equity</h4>
+                    <p class="text-gray-600">Shares of top global companies.</p>
+                </div>
+                <div class="arrow text-4xl font-light hidden md:block">→</div>
+                 <div class="arrow text-4xl font-light md:hidden">↓</div>
+                <div class="flow-item bg-white p-6 rounded-lg shadow-md w-full md:w-60">
+                    <p class="text-4xl mb-2">🥇</p>
+                    <h4 class="text-xl font-bold text-gray-900">Commodity</h4>
+                    <p class="text-gray-600">Gold, silver, crude oil, and more.</p>
+                </div>
+                <div class="arrow text-4xl font-light hidden md:block">→</div>
+                <div class="arrow text-4xl font-light md:hidden">↓</div>
+                <div class="flow-item bg-white p-6 rounded-lg shadow-md w-full md:w-60">
+                    <p class="text-4xl mb-2">💱</p>
+                    <h4 class="text-xl font-bold text-gray-900">Forex</h4>
+                    <p class="text-gray-600">Trading in global currency pairs.</p>
+                </div>
+                 <div class="arrow text-4xl font-light hidden md:block">→</div>
+                 <div class="arrow text-4xl font-light md:hidden">↓</div>
+                <div class="flow-item bg-white p-6 rounded-lg shadow-md w-full md:w-60">
+                    <p class="text-4xl mb-2">🔗</p>
+                    <h4 class="text-xl font-bold text-gray-900">Crypto</h4>
+                    <p class="text-gray-600">Digital assets like Bitcoin & Ethereum.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="problem" class="my-20">
+             <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">The Problem with DIY Investing</h3>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Market knowledge isn't enough. Even major stocks can stagnate for years, leaving your capital idle. This chart visualizes the "zero return" trap that many individual investors fall into. For example, Tata Motors stock returned 0% from June 2023 to April 2025, while Wipro gave 0% return from May 2022 to May 2025. And TCS's price fell from ₹3120 in Jan 2021 to ₹3003 in Aug 2025.</p>
+            </div>
+            <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                <div class="chart-container">
+                    <canvas id="stagnantStocksChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="comparison" class="my-20">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">A Better Way: Our Performance vs. Alternatives</h3>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">We remove the uncertainty. See how our guaranteed 25% return stacks up against the unpredictable and often lower returns of traditional investment vehicles.</p>
+            </div>
+             <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                <div class="chart-container h-96 max-h-[500px]">
+                    <canvas id="comparisonChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section id="growth" class="my-20">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">Visualize Your Growth</h3>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Choose the plan that fits your financial goals. Whether you're building long-term wealth or seeking powerful short-term gains, our platform delivers.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                    <h4 class="text-2xl font-bold text-gray-900">Plan 1: Harvest an Income for Life</h4>
+                    <p class="mt-2 text-gray-600 mb-4">Watch an initial investment of ₹1,00,000 compound at 25% annually. This chart shows how your capital grows exponentially, creating a foundation for perpetual income.</p>
+                    <div class="chart-container">
+                        <canvas id="compoundingChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-gray-100 rounded-lg shadow-md p-6 flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-2xl font-bold text-gray-900">Plan 2: Turn Money Into a Powerhouse</h4>
+                        <p class="mt-2 text-gray-600 mb-4">Need faster results? This plan delivers a remarkable 25% profit in just one year. The visualization below shows the principal and the guaranteed profit after 12 months.</p>
+                    </div>
+                    <div class="chart-container h-64 md:h-auto">
+                        <canvas id="powerhouseChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="text-center mt-16 mb-8">
+             <h3 class="text-3xl md:text-4xl font-bold text-gray-900">Ready to Grow with Purpose?</h3>
+             <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Stop gambling on the market. Start investing with a guarantee. Your financial future is one decision away.</p>
+             <button class="mt-8 bg-gradient-to-r from-[#38A3A5] to-[#80D9A1] text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow duration-300">
+                Start Your Hassle-Free Investment with GrowWithUs Today
+            </button>
+             <div class="bg-gray-100 rounded-lg shadow-md p-6 mt-8">
+                <div class="flex flex-col md:flex-row md:justify-around md:items-start text-left space-y-6 md:space-y-0 md:space-x-8">
+                    <div class="w-full md:w-1/2">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-4">📞 Get in Touch</h4>
+                        <p class="text-gray-600 mb-2">If you’d like more details or personalized guidance about our investment plans, we’re here to help.</p>
+                        <ul class="text-gray-800 space-y-2">
+                            <li>📱 <a href="tel:+916268223749" class="text-blue-600 hover:underline">+91 62682 23749</a></li>
+                            <li>📱 <a href="tel:+917867656787" class="text-blue-600 hover:underline">+91 78676 56787</a></li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-1/2">
+                        <h4 class="text-2xl font-bold text-gray-900 mb-4">🏦 Banking Information</h4>
+                        <p class="text-gray-600 mb-2">For secure transactions, please find our official banking details below:</p>
+                        <ul class="text-gray-800 space-y-2">
+                            <li><span class="font-bold">Bank Account Number:</span> 8989473893875859</li>
+                            <li><span class="font-bold">IFSC Code:</span> HYUJIL</li>
+                            <li><span class="font-bold">GST Number:</span> JJIKH849879JJHGJ</li>
+                        </ul>
+                    </div>
+                </div>
+             </div>
+        </footer>
+
+    </div>
+
+    <script>
+        const wrapLabel = (label) => {
+            const maxLength = 16;
+            if (label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            });
+            lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+              return label.join(' ');
+            }
+            return label;
+        };
+        
+        const sharedChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: '#4B5563',
+                        font: {
+                            size: 14,
+                            family: 'Inter'
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    },
+                    backgroundColor: '#1F2937',
+                    titleFont: { size: 16, family: 'Inter' },
+                    bodyFont: { size: 14, family: 'Inter' },
+                    padding: 12,
+                    cornerRadius: 8
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    grid: {
+                        color: '#E5E7EB'
+                    },
+                    ticks: {
+                        color: '#4B5563',
+                        font: { family: 'Inter' }
+                    }
+                },
+                x: {
+                    grid: {
+                        display: false
+                    },
+                    ticks: {
+                        color: '#4B5563',
+                        font: { family: 'Inter' }
+                    }
+                }
+            }
+        };
+
+        const colors = {
+            primary: '#38A3A5', // Lighter Green
+            secondary: '#80D9A1', // Lighter Teal
+            accent: '#FFB800',
+            danger: '#FF0044',
+            neutral: '#9CA3AF',
+            info: '#1E40AF'
+        };
+
+        const stagnantStocksCtx = document.getElementById('stagnantStocksChart').getContext('2d');
+        new Chart(stagnantStocksCtx, {
+            type: 'line',
+            data: {
+                labels: ['8 Jan 2021', '6 May 2022', '30 Jun 2023', '11 Apr 2025', '2 May 2025', '1 Aug 2025'],
+                datasets: [{
+                    label: 'Wipro',
+                    data: [null, 242, null, null, 242, null],
+                    borderColor: colors.danger,
+                    backgroundColor: 'rgba(255, 0, 68, 0.1)',
+                    fill: false,
+                    tension: 0,
+                    spanGaps: false
+                }, {
+                    label: 'Tata Motors',
+                    data: [null, null, 595, 595, null, null],
+                    borderColor: colors.neutral,
+                    backgroundColor: 'rgba(156, 163, 175, 0.1)',
+                    fill: false,
+                    tension: 0,
+                    spanGaps: false
+                }, {
+                    label: 'TCS',
+                    data: [3120, null, null, null, null, 3003],
+                    borderColor: colors.info,
+                    backgroundColor: 'rgba(30, 64, 175, 0.1)',
+                    fill: false,
+                    tension: 0,
+                    spanGaps: false
+                }]
+            },
+            options: {
+                ...sharedChartOptions,
+                plugins: {
+                    ...sharedChartOptions.plugins,
+                    tooltip: {
+                        ...sharedChartOptions.plugins.tooltip,
+                        callbacks: {
+                            ...sharedChartOptions.plugins.tooltip.callbacks,
+                            afterBody: function(context) {
+                                const datasetIndex = context[0].datasetIndex;
+                                if (datasetIndex === 0) {
+                                    return 'Duration: 2 years, 11 months';
+                                } else if (datasetIndex === 1) {
+                                    return 'Duration: 1 year, 9 months';
+                                } else if (datasetIndex === 2) {
+                                    return 'Duration: 4 years, 6 months, 24 days (Price fell)';
+                                }
+                                return '';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                     y: {
+                        ...sharedChartOptions.scales.y,
+                        ticks: {
+                            ...sharedChartOptions.scales.y.ticks,
+                             callback: function(value) {
+                                return '₹' + value;
+                            }
+                        }
+                     }
+                }
+            }
+        });
+
+        const comparisonCtx = document.getElementById('comparisonChart').getContext('2d');
+        new Chart(comparisonCtx, {
+            type: 'bar',
+            data: {
+                labels: [wrapLabel('Our Company (Guaranteed)'), wrapLabel('Mutual Funds (Average)'), wrapLabel('Insurance Policies (Average)')],
+                datasets: [{
+                    label: 'Annual Return Rate (%)',
+                    data: [25, 12.5, 5.5],
+                    backgroundColor: [colors.primary, colors.secondary, colors.accent],
+                    borderColor: ['#FFFFFF'],
+                    borderWidth: 2,
+                    borderRadius: 8,
+                }]
+            },
+            options: {
+                ...sharedChartOptions,
+                indexAxis: 'y',
+                plugins: {
+                    ...sharedChartOptions.plugins,
+                    legend: { display: false }
+                },
+                scales: {
+                    x: {
+                        ...sharedChartOptions.scales.x,
+                        ticks: {
+                            ...sharedChartOptions.scales.x.ticks,
+                            callback: function(value) {
+                                return value + '%';
+                            }
+                        }
+                    },
+                    y: {
+                        ...sharedChartOptions.scales.y,
+                        grid: { display: false }
+                    }
+                }
+            }
+        });
+
+        const compoundingCtx = document.getElementById('compoundingChart').getContext('2d');
+        new Chart(compoundingCtx, {
+            type: 'line',
+            data: {
+                labels: ['Year 0', 'Year 1', 'Year 2', 'Year 3', 'Year 4', 'Year 5', 'Year 6', 'Year 7'],
+                datasets: [{
+                    label: 'Total Value (₹)',
+                    data: [100000, 125000, 156250, 195313, 244141, 305176, 381470, 476837],
+                    borderColor: colors.primary,
+                    backgroundColor: 'rgba(56, 163, 165, 0.1)',
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                ...sharedChartOptions,
+                 scales: {
+                     y: {
+                        ...sharedChartOptions.scales.y,
+                        ticks: {
+                            ...sharedChartOptions.scales.y.ticks,
+                             callback: function(value) {
+                                return '₹' + (value / 1000) + 'k';
+                            }
+                        }
+                     }
+                }
+            }
+        });
+
+        const powerhouseCtx = document.getElementById('powerhouseChart').getContext('2d');
+        new Chart(powerhouseCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Initial Investment', 'Guaranteed Profit'],
+                datasets: [{
+                    label: '1-Year Growth',
+                    data: [100, 25],
+                    backgroundColor: [colors.secondary, colors.primary],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 4,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                           color: '#4B5563',
+                           font: { size: 14, family: 'Inter' }
+                        }
+                    },
+                    tooltip: {
+                        ...sharedChartOptions.plugins.tooltip,
+                        callbacks: {
+                            ...sharedChartOptions.plugins.tooltip.callbacks,
+                            label: function(context) {
+                                let label = context.label || '';
+                                if (label) {
+                                    label += ': ';
+                                }
+                                if (context.parsed !== null) {
+                                    label += new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', minimumFractionDigits: 0 }).format(context.raw * 1000);
+                                }
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
